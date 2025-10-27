@@ -1,38 +1,43 @@
-## Hi there<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px"> 
+## Hi there <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px">
 
-I'm Shanu Mishra,an App Developer :iphone: from India who is passionate about technologies and innovation
+I'm **Ahmed Eid**, a passionate **programming learner** 💻 from Egypt 🇪🇬  
+I’m focused on improving my skills in **C++**, **Python**, and **Computer Science fundamentals**.  
+I love solving problems, learning algorithms, and building my knowledge step by step 🚀.
 
+---
 
-### ⚡ Technologies
-Talk to me about
-- Mobile application development using **Flutter**
-- Web development-**HTML/CSS,Javascript**
-- Backend development-**Firebase,SQL**
-- Data Analytics -**Python,R**
-- Blockchain- **Solidity**
-- Digital Marketing
-- Robotic Process Automation-Blue Prism,Automation Anywhere
+### ⚡ Technologies & Skills
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/ethereum/ethereum.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/django/django.png"></code>
+- 💻 **Programming Languages:** C++, Python  
+- 🧠 **Core Knowledge:** Computer Basics, Data Structures, Algorithms  
+- 🌐 **Learning Next:** Web Development (HTML, CSS, JavaScript)
+- 🛠️ **Tools:** Git & GitHub
 
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/main/topics/cpp/cpp.png"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/main/topics/github/github.png"></code>
 
+---
 
+### 🎯 Current Goals
 
-###  📫 How to reach me:
+- 🚀 Build simple projects using **C++** and **Python**  
+- 📚 Learn **problem-solving techniques**  
+- 🔍 Understand algorithms and data structures deeply  
+- 🌱 Contribute to open-source in the future
 
-[![Twitter Badge](https://img.shields.io/badge/-@ShanuMishra1515-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/ShanuMishra1515)](https://twitter.com/ShanuMishra1515) 
-[![Linkedin Badge](https://img.shields.io/badge/-ShanuMishra-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kunalraghav/)](https://www.linkedin.com/in/shanu-mishra/)
-[![Twitter URL](https://img.shields.io/twitter/url?color=%23fb3958&label=follow&logo=instagram&logoColor=%23fb3958&style=flat-square&url=https%3A%2F%2Fwww.instagram.com%2Falejorc_)](https://www.instagram.com/mishra.shanu15/)
- [![Medium Badge](https://img.shields.io/badge/-@mishra.shanu15-03a57a?style=flat-square&labelColor=000000&logo=Medium&link=https://medium.com/@mishra.shanu15/)](https://medium.com/@mishra.shanu15/)
-[![Gmail Badge](https://img.shields.io/badge/Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:mishra.shanu15@gmail.com)](mailto:mishra.shanu15@gmail.com)
-<img align="center" alt="GIF" src="https://media.giphy.com/media/RK5KD6UcUpAt92zZvt/giphy.gif" />
-<img align="center" alt="GIF" src="https://media.giphy.com/media/hrSFdM4rg8VFpXyz2m/giphy.gif" />
+---
+
+### 📫 How to reach me
+
+[![Gmail Badge](https://img.shields.io/badge/-ae1225333%40gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:ae1225333@gmail.com)](mailto:ae1225333@gmail.com)
+
+---
+
+<img align="center" alt="GIF" src="https://media.giphy.com/media/RK5KD6UcUpAt92zZvt/giphy.gif" width="400"/>
+<img align="center" alt="GIF" src="https://media.giphy.com/media/hrSFdM4rg8VFpXyz2m/giphy.gif" width="400"/>
+
+---
+
+⭐ **"Keep coding, keep growing."**
